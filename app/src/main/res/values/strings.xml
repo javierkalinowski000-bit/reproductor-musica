@@ -1,3 +1,13 @@
 <resources>
-    <string name="app_name">Reproductor musica IA</string>
+    <string name="app_name">Reproductor Música IA</string>
+    <string name="play">Reproducir</string>
+    <string name="pause">Pausar</string>
+    <string name="next">Siguiente</string>
+    <string name="previous">Anterior</string>
+    <string name="volume">Volumen</string>
+    <string name="my_music">Mi Música</string>
+    <string name="unknown_title">Título Desconocido</string>
+    <string name="unknown_artist">Artista Desconocido</string>
+    <string name="permission_needed">Esta app necesita acceso a tus archivos de música</string>
+    <string name="grant_permission">Conceder Permiso</string>
 </resources>
